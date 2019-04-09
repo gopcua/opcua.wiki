@@ -1,3 +1,9 @@
+## Note
+
+This code is based on an older version of the library and will not work as described.
+We will leave it as a reference for someone who is interested. Feel free to update
+it to the current state of the library.
+
 With the latest Go 1.11 you're able to compile Go code to WebAssembly. OPC UA is able to communicate via websockets. So why not use gopcua in the browser to decode/encode binary OPC UA messages directly in the browser?
 
 Here is a very rough demo with a hard coded float value. Much of the code is taken from the [Go WebAssembly wiki](https://github.com/golang/go/wiki/WebAssembly).
