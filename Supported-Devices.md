@@ -66,7 +66,7 @@ Basic256 | SignAndEncrypt
 Basic256Sha256 | Sign 
 Basic256Sha256 | SignAndEncrypt 
 
-### Siemens PLC 1500
+### Siemens SIMATIC S7-1500 PLC
 
 #### Authentication
 
