@@ -1,5 +1,9 @@
 Below is a list of devices/applications we have tested the client with. Please update the list with your own devices.
 
+### Certificate Requirements
+
+* `Basic256Sha256` requires a SHA256 signature, e.g. `openssl x509 -req -sha256 ...`. By default, `openssl` creates only a SHA1 signature.
+
 ### Kepware v6
 
 #### Authentication
@@ -79,5 +83,5 @@ Basic128Rsa15 | Sign | OK
 Basic128Rsa15 | SignAndEncrypt | OK
 Basic256 | Sign | OK
 Basic256 | SignAndEncrypt | OK
-Basic256Sha256 | Sign | StatusBadSecurityChecksFailed (0x80130000)
-Basic256Sha256 | SignAndEncrypt | StatusBadSecurityChecksFailed (0x80130000)
+Basic256Sha256 | Sign | OK
+Basic256Sha256 | SignAndEncrypt | OK
