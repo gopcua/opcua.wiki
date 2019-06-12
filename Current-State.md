@@ -1,5 +1,3 @@
-# Current State
-
 ## 12 Jun 2019
 
  * crypto support seems to be working well
