@@ -85,3 +85,16 @@ Basic256 | Sign | OK
 Basic256 | SignAndEncrypt | OK
 Basic256Sha256 | Sign | OK
 Basic256Sha256 | SignAndEncrypt | OK
+
+### Phoenix Contact PLCNext
+
+#### Authentication
+
+- Username
+
+Security Policy | Security Mode | Status
+--------------- | ------------- | ------
+Basic256 | Sign | OK
+Basic256 | SignAndEncrypt | OK
+Basic256Sha256 | Sign | OK
+Basic256Sha256 | SignAndEncrypt | OK
